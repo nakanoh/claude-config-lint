@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)"
+    ],
+  // 末尾カンマとコメントを含む壊れたJSON
+}
